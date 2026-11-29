@@ -17,13 +17,13 @@ Cloud Run 릴리스 노트에 11월 23일자로 Node.js 26과 Python 3.15 런타
 
 ## 1. 이번에 나온 런타임
 
-| 런타임 ID   | 상태    | 기본 스택   | deprecation | decommission |
-| ----------- | ------- | ----------- | ----------- | ------------ |
-| `nodejs26`  | GA      | `google-24` | 2029-04-30  | 2029-10-31   |
-| `python315` | GA      | `google-24` | 2031-10-10  | 2032-04-10   |
-| `static24`  | Preview | `google-24` | 미정        | 미정         |
+| 런타임 ID   | 상태    | deprecation | decommission |
+| ----------- | ------- | ----------- | ------------ |
+| `nodejs26`  | GA      | 2029-04-30  | 2029-10-31   |
+| `python315` | GA      | 2031-10-10  | 2032-04-10   |
+| `static24`  | Preview | 미정        | 미정         |
 
-빌더 문서를 보면 `google-24` 스택은 Ubuntu 24 기반이다. `gcloud run deploy`가 쓰는 기본 빌더 `latest` 태그도 `google-24`를 가리킨다. 런타임 ID는 명령줄이나 Terraform에서 배포할 때 주로 쓰는 값이다.
+세 런타임 모두 기본 스택은 `google-24`이고, 빌더 문서를 보면 이 스택은 Ubuntu 24 기반이다. `gcloud run deploy`가 쓰는 기본 빌더 `latest` 태그도 `google-24`를 가리킨다. 런타임 ID는 명령줄이나 Terraform에서 배포할 때 주로 쓰는 값이다.
 
 ## 2. 지금 지원 상태 확인하기
 
